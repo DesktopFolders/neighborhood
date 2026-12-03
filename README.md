@@ -1,7 +1,7 @@
 # neighborhood
 All the Buzz
 
-[World Goals](http://cloudroot.localhost/project/goals/#tab=goals&display=grid)  
+[World Goals](https://neighborhood.org/project/goals/#tab=goals&display=grid)  
 
 Scenes  
 [Groundwater Recharge](https://neighborhood.org/project/goals/world/groundwater/) - Lead: Loren Heyns  
