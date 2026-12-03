@@ -6,3 +6,5 @@ All the Buzz
 Scenes  
 [Groundwater Recharge](https://neighborhood.org/project/goals/world/groundwater/) - Lead: Loren Heyns  
 [Aquatic Life](https://neighborhood.org/project/goals/world/aquatic/) - By Maksymilian Dendura  
+
+Join us in [Buzz](https://northstar-ai-labs.com/buzz)  
